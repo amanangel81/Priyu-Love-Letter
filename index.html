@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For Priyu ❤️</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="floating-wrap" id="floatingWrap"></div>
+
+  <main>
+    <section id="intro" class="card">
+      <h1>For Priyu ❤️</h1>
+      <p>Hi beautiful. I made a little love adventure just for you.</p>
+      <p class="subtle">Three clues. One heart. Then your letter 💌</p>
+      <p class="tiny">From Aman, your Khaman 🌹</p>
+      <button id="startBtn" type="button">Start the clues</button>
+    </section>
+
+    <section id="quiz" class="card hidden">
+      <div class="progress">Question <span id="qIndex">1</span> of 3</div>
+      <h2 id="questionText"></h2>
+
+      <div class="input-wrap">
+        <input id="answerInput" type="text" autocomplete="off" placeholder="Type your answer here" />
+        <button id="submitBtn" type="button">Submit answer</button>
+        <div id="status" class="status"></div>
+      </div>
+    </section>
+
+    <section id="letterPage" class="card hidden">
+      <h1>To My Priyu ❤️</h1>
+      <div class="letter-shell">
+        <span class="corner c1">🌹</span>
+        <span class="corner c2">❤️</span>
+        <span class="corner c3">❤️</span>
+        <span class="corner c4">🌹</span>
+
+        <p>These past 6 months have made me the happiest man alive.</p>
+        <p>Every time I look at you, all my worries melt away. You are truly the light of my life, Pri.</p>
+        <p>You should see the smile on my face every time I get a text or call from you. Going from FaceTiming in that hotel in Chicago when we barely knew each other, to still keeping that same flame alive, is something I cherish so deeply, baby.</p>
+        <p>I just want you to know how loved you are, and always will be. I will always protect you and stand by you. You genuinely mean more to me than words can ever describe.</p>
+        <p>Thank you for the best 6 months, Priya. I love you from your feet to your head, and way past the sky ❤️</p>
+
+        <p class="signature">Love,<br/>khaman ;)</p>
+      </div>
+
+      <p class="tiny bottom-note">Forever us, Priyu and Khaman ❤️</p>
+      <button id="replayBtn" type="button">Play clues again</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

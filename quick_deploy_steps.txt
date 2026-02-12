@@ -1,0 +1,8 @@
+Quick deploy steps
+
+1. Unzip this folder
+2. Open Netlify Drop in browser
+3. Drag this folder in
+4. Copy the generated URL
+5. Paste URL into send_this_link.txt and CLICK_ME_AFTER_HOSTING.url
+6. Send only that URL in your email to Priya
